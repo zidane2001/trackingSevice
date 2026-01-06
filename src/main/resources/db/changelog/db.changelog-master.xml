@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.17.xsd">
+
+    <!-- Include all changelog files -->
+    <include file="v1/01-create-tracking-view.sql" />
+    <include file="v1/02-create-tracking-history.sql" />
+    <include file="v1/03-create-axon-tables.sql" />
+
+</databaseChangeLog>
